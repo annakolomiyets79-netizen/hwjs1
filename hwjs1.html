@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <div>Helo</div>
+    <script>
+        let x = prompt("Введите число: ")
+        let y = prompt("Введите второе число")
+        if (x > y) {
+            alert(x);
+        }
+        else {
+            alert(y);
+        }
+
+        let num = prompt("Введите число для проверки кратности к 5")
+        if (num % 5 == 0) {
+            alert("Кратно 5")
+        } else {
+            alert("Не кратно 5")
+        }
+
+        let month = prompt("введите номер месяца");
+
+        if (month == 12 || month == 1 || month == 2) {
+            alert("Зима");
+        } else if (month >= 3 && month <= 5) {
+            alert("Весна");
+        } else if (month >= 6 && month <= 8) {
+            alert("Лето");
+        } else if (month >= 9 && month <= 11) {
+            alert("Осень");
+        } else {
+            alert("error");
+        }
+
+        let day = Number(prompt("Введите день недели от 1 до 7"));
+
+        switch (day) {
+            case 1:
+                alert("Понедельник - программирование");
+                break;
+            case 2:
+                alert("Вторник - спорт");
+                break;
+            case 3:
+                alert("Среда - программирование");
+                break;
+            case 4:
+                alert("Четверг - спорт");
+                break;
+            case 5:
+                alert("Пятница - творчество");
+                break;
+            case 6:
+                alert("Суббота - друзья");
+                break;
+            case 7:
+                alert("Воскресенье - отдых");
+                break;
+        }
+
+        let a = Number(prompt("Первое число"));
+        let b = Number(prompt("Второе число"));
+        let sign = prompt("Знак + - * /");
+
+        if (sign == "+") {
+            alert(a + b);
+        } else if (sign == "*") {
+            alert(a * b);
+        } else if (sign == "-") {
+            alert(a - b);
+        } else if (sign == "/") {
+            alert(a / b);
+        } else {
+            alert("error");
+        }
+
+        let number = Number(prompt("Введите число от 1 до 7"));
+
+        switch (number) {
+            case 1:
+                alert("Философский камень");
+                break;
+            case 2:
+                alert("Тайная комната");
+                break;
+            case 3:
+                alert("Узник азкабана");
+                break;
+            case 4:
+                alert("Кубок огня");
+                break;
+            case 5:
+                alert("Орден феникса");
+                break;
+            case 6:
+                alert("Принц полукровка");
+                break;
+            case 7:
+                alert("Дары смерти");
+                break;
+        }
+    </script>
+</body>
+
+</html>
